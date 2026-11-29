@@ -1,0 +1,1 @@
+<details open ontoggle="document.title='xss_det'">x</details>
